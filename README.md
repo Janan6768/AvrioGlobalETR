@@ -164,4 +164,4 @@ Make sure all required dependencies are installed:
 
 ## License
 
-This project is for educational and demonstration purposes.
+This project is for Entry Test Requirements....
